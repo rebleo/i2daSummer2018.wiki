@@ -1,7 +1,7 @@
 Welcome to the i2daSummer2018 wiki!
 
 ### The Class: 
-* [rebecca]()
+* [Professor Leopold]()
 * [Harrison]
 * [Joanna]
 * [Ashley]
