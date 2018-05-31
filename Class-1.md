@@ -9,3 +9,15 @@
 ***
 ##### Assignements:
 * [rebecca]()
+* [Harrison]
+* [Joanna]
+* [Ashley]
+* [Karen]
+* [Vanessa]
+* [Konstantinos]
+* [Ashley]
+* [Jimmy]
+* [Yaniesel]
+* [Michiko]
+* [Yougeeta]
+* [Nastaja]
