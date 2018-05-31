@@ -1,4 +1,4 @@
-Intro to Course, Class & Instructor
+#### Intro to Course, Class & Instructor
 Student Past Experiences and Goals
 Screening: Persistence of Vision: Intro to Sequential Image Making
 Review Syllabus
