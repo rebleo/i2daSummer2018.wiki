@@ -1,4 +1,4 @@
-#### Intro to Digital Animation, Init!
+#### Introduction to Intro to Digital Animation!
 ##### In Class:
 * Intro to Course, Class & Instructor
 * Student Past Experiences and Goals
