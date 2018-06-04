@@ -1,5 +1,5 @@
 #### Animating w/ Photoshop
-##### In Class:
+##### In Class
 * Assignment Discussion
 * Pixelation Screening
 * Principles 1 & 2: Squash and Stretch & Anticipation
