@@ -1,1 +1,13 @@
-...
+#### Intro to Stop Motion
+##### In Class
+* Screening: Stop Motion
+* Principles 3 & 4: Staging & Straight Ahead Action and Pose to Pose
+* Storyboarding - Planing the Visual Narrative
+* Decide Stop Motion Groups + Brainstorm
+***
+**Exercise**: Along with your group - storyboard out your stop motion project. Be prepared to show your work at the end of class.
+***
+##### Assignment:
+Assignment: 
+* Do: Project 1 - Make An Animated Gif. It must be at least 5 discreet frames. Upload it to your blog. Post a link to the wiki.
+***
