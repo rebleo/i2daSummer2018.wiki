@@ -4,8 +4,8 @@
 * Student Past Experiences and Goals
 * Screening: Persistence of Vision: Intro to Sequential Image Making
 * Review Syllabus
-* Set Up [Github](http://github.com) account.
-
+* Set Up [Github](http://github.com), [Vimeo](http//vimeo.com) + etc accounts.
+* **Exercise**: Posting a link and image to the Wiki.
 ***
 ##### Assignements:
 * [rebecca]()
