@@ -1,5 +1,6 @@
 #### Stop Motion Studio
 ##### In Class
+* Project 1 - Gif Discussion + Critique
 * Work on Stop Motion Projects
 
 ***
