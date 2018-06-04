@@ -5,7 +5,7 @@
 * Screening: Persistence of Vision: Intro to Sequential Image Making
 * Review Syllabus
 * Set Up [Github](http://github.com), [Vimeo](http//vimeo.com) + etc accounts.
-* **Exercise**: Posting a link and image to the Wiki.
+* **Exercise**: Posting a link and image to the [home page](https://github.com/rebleo/i2daSummer2018/wiki) of the Wiki.
 ***
 ##### Assignements:
 * [rebecca]()
