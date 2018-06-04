@@ -6,6 +6,7 @@ Welcome to the i2daSummer2018 wiki!
 * [Joanna]
 * [Ashley]
 * [Karen]
+* [Bryan]
 * [Vanessa]
 * [Konstantinos]
 * [Ashley]
