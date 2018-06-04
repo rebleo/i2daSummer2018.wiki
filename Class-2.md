@@ -9,4 +9,5 @@
 ***
 ##### Assignment:
 * Share: Post your gifs.
+* Project 1 - An Animated Gif is due Thursday June 7.
 ***
