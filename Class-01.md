@@ -14,7 +14,8 @@
 * Read: [The Principles of Animation](http://oldobjectsnewideas.com/_reading/Disney12Principles.pdf) - Frank Thomas + Ollie Johnston
 ***
 ##### Assignments:
-* [rebecca](http://www.google.com)
+* [rebecca](hhttps://www.youtube.com/watch?v=VCmYfJQ0j4Y) I think bevis and butthead were geniuses amsoemthogn.
+
 * [Harrison]
 * [Joanna]
 * [Ashley]
