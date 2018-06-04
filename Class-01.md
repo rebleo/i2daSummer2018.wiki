@@ -7,7 +7,7 @@
 * Set Up [Github](http://github.com), [Vimeo](http//vimeo.com) + etc accounts.
 * Intro to Photoshop
 
-** (Class Notes](http://oldobjectsnewideas.com/ida/summer2018/class1.pdf)
+** [Class Notes](http://oldobjectsnewideas.com/ida/summer2018/class1.pdf)
 ***
 **Exercise**: Using Photoshop: create and edit an image and post it to the [home page](https://github.com/rebleo/i2daSummer2018/wiki) of the Wiki.
 ***
