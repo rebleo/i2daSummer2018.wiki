@@ -6,7 +6,7 @@ Welcome to the i2daSummer2018 wiki!
 * [Harrison]
 * [Joanna]
 * [Ashley]
-* [Karen]- ![](https://karenloanimation.wordpress.com/2018/06/04/self-portrait)
+* [Karen]- ![](https://karenloanimation.files.wordpress.com/2018/06/selfportrait.jpg)
 * [Bryan]
 * [Vanessa]
 * [Konstantinos]
