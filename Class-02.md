@@ -5,7 +5,7 @@
 * Principles 1 & 2: Squash and Stretch & Anticipation
 * Demo: Making Gifs in Photoshop 
 ***
-**Exercise**: Pair pixelation animation
+**Exercise**: Pair pixelation / Stop Motion Animated Gif
 ***
 ##### Assignment:
 * Share: Post your gifs.
