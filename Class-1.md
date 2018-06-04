@@ -10,7 +10,7 @@
 **Exercise**: Using Photoshop: create and edit an image and post it to the [home page](https://github.com/rebleo/i2daSummer2018/wiki) of the Wiki.
 ***
 ##### Assignment:
-* Share: Post a link of any animation you enjoy and a few sentences why.
+* Share: By your name below - post a link to an animation you enjoy and a few sentences why.
 ***
 ##### Assignments:
 * [rebecca]()
