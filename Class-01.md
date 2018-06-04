@@ -22,7 +22,8 @@
 * [Harrison]
 * [Joanna]
 * [Ashley]
-* [Karen]
+* [Karen]- [Aggretsuko](https://www.netflix.com/search?q=agg&jbv=80198505&jbp=0&jbr=0)- I like Aggretsuko because it is humorous and I can relate to the situations the main character faces. I also like the character designs it is simple, but the details make it more realistic.
+
 * [Vanessa]
 * [Konstantinos]
 * [Ashley]
