@@ -14,7 +14,7 @@
 * Read: [The Principles of Animation](http://oldobjectsnewideas.com/_reading/Disney12Principles.pdf) - Frank Thomas + Ollie Johnston
 ***
 ##### Assignments:
-* rebecca -
+* Rebecca - [Daria](http://www.mtv.com/episodes/z6hbif/daria-esteemsters-season-1-ep-101) - I liked Daria because it followed a typical sitcom format but there was no studio audience or laugh track. So you were never quite sure when to laugh, which was awkward - like high school actually was. 
 
 * [Harrison]
 * [Joanna]
