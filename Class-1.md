@@ -9,7 +9,7 @@
 ***
 ##### Assignment:
 * Share: Post a link of any animation you enjoy and a few sentences why.
- 
+***
 ##### Assignments:
 * [rebecca]()
 * [Harrison]
