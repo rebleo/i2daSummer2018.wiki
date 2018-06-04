@@ -8,10 +8,13 @@
 * Intro to Photoshop
 ***
 **Exercise**: Using Photoshop: create and edit an image and post it to the [home page](https://github.com/rebleo/i2daSummer2018/wiki) of the Wiki.
-
+***
+##### Assignment:
+* Share: By your name below - post a link to an animation you enjoy and a few sentences why.
+* Read: [The Principles of Animation](http://oldobjectsnewideas.com/_reading/Disney12Principles.pdf) - Frank Thomas + Ollie Johnston
 ***
 ##### Assignments:
-* [rebecca]()
+* [rebecca](http://www.google.com)
 * [Harrison]
 * [Joanna]
 * [Ashley]
