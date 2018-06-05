@@ -10,7 +10,7 @@
 **Exercise**: Pair pixelation / Stop Motion Animated Gif
  * Group 1 - konstantinos, Nastaja, Joanna - [Our Great Pixelation Gif](https://joannacruz65.wixsite.com/animation/single-post/2018/06/05/Group-Gif)
  * Group 2 - Vanessa, Michiko, Priya - [The Backpack Race](https://qcpriyasingh.wixsite.com/portfolio/classwork?lightbox=dataItem-ji0p8r3x)
- * Group 3
+ * Group 3 - 
  * Group 4 - Yanisel, Bryan, Jimmy -
 ***
 ##### Assignment:
