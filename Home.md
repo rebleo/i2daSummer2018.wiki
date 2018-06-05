@@ -9,7 +9,7 @@ Welcome to the i2daSummer2018 wiki!
 * [Karen]- ![](https://karenloanimation.files.wordpress.com/2018/06/selfportrait.jpg?w=124&h=186)
 * [Bryan]
 * Vanessa - ![](https://vanevisual.files.wordpress.com/2018/06/selfportrait.jpg)
-* [Konstantinos]
+* [Konstantinos] [image](https://www.tumblr.com/dashboard)
 * [Ashley]
 * [Jimmy]- ![](https://jpalencia98.tumblr.com/post/174580645990/self-portrait)
 * [Yanisel]![](https://yaniselramirez.files.wordpress.com/2018/06/img_0869.jpg)
