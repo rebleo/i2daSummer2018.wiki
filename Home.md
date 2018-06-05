@@ -11,7 +11,7 @@ Welcome to the i2daSummer2018 wiki!
 * Vanessa - ![](https://vanevisual.files.wordpress.com/2018/06/selfportrait.jpg)
 * [Konstantinos] [image](https://kmoriatis.tumblr.com/image/174585955871)
 * [Ashley]
-* [Jimmy]- ![](https://jpalencia473635359.files.wordpress.com/2018/06/img_1508.jpg)
+* [Jimmy]- ![](https://jpalencia473635359.files.wordpress.com/2018/06/downsize.jpg)
 * [Yanisel]![](https://yaniselramirez.files.wordpress.com/2018/06/img_0869.jpg)
 * [Michiko] - ![](https://michikosa.files.wordpress.com/2018/06/michiko_photo_colored1.jpg)
 * [Yougeeta]
