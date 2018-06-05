@@ -27,7 +27,8 @@
 * [Vanessa]
 * [Konstantinos]
 * [Ashley]
-* [Jimmy]
+* [Jimmy] - [Tokyo Ghoul](http://kissanime.ru/Anime/Tokyo-Ghoul) - I like Tokyo Ghoul because I love the concept of ghouls 
+ living amongst humans and not knowing. The show has its horror, action, drama, and weird/funny moments. It starts off slow but it definitely does pick up the pace eventually.
 * [Yanisel][Teen Titans](https://youtu.be/Qci4dQxWq84) I like Teen Titans Go because apart from being full of comedy and childish stupidity I like their graphics and color choices. I like as well the combination of real-life footage overlapped by the cartoons.
 * [Michiko]
 * [Yougeeta]
