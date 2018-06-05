@@ -28,7 +28,7 @@
 * [Konstantinos]
 * [Ashley]
 * [Jimmy]
-* [Yaniesel]
+* [Yanisel]
 * [Michiko]
 * [Yougeeta]
 * [Nastaja]- [Family Guy](https://www.fox.com/family-guy/?cmpid=org=dcg::ag=360i::mc=cpc::src=google::cmp=foxweb::add=family_guy&gclid=Cj0KCQjwxtPYBRD6ARIsAKs1XJ7pvL4Kry4-BR2dd-hZ0tikgTbYGllAN0KeEeYBe88OCN2ABcVEF1UaAqBVEALw_wcB)- I can't help but enjoy the simplicity of the characters, the insanity of the plots and how each episode does not have to follow the next. I also like being able to see the contrast from the earlier episodes show how the animation has developed over time. 
