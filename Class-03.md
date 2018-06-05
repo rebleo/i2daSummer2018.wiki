@@ -13,3 +13,5 @@
 Project 1 - Animated Gif
 
 * Rebecca - [My Great Gif Title](http://oldobjectsnewideas.com/ida/kanye.gif)
+* Student1
+* Student2 
