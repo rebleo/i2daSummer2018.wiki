@@ -16,3 +16,4 @@ Welcome to the i2daSummer2018 wiki!
 * [Michiko] - ![](https://michikosa.files.wordpress.com/2018/06/michiko_photo_colored1.jpg)
 * [Yougeeta]
 * [Nastaja]
+* yasmin
