@@ -11,7 +11,7 @@ Welcome to the i2daSummer2018 wiki!
 * [Vanessa]
 * [Konstantinos]
 * [Ashley]
-* [Jimmy]![](https://jpalencia98.tumblr.com/post/174580645990/king)
+* [Jimmy] - ![](https://jpalencia98.tumblr.com/post/174580645990/king)
 * [Yaniesel]
 * [Michiko]
 * [Yougeeta]
