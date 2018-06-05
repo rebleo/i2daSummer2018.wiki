@@ -11,7 +11,7 @@
  * Group 1 - konstantinos, Nastaja, Joanna - [Our Great Pixelation Gif](https://joannacruz65.wixsite.com/animation/single-post/2018/06/05/Group-Gif)
  * Group 2 - Vanessa, Michiko, Priya - [The Backpack Race](https://qcpriyasingh.wixsite.com/portfolio/classwork?lightbox=dataItem-ji0p8r3x)
  * Group 3 - Harrison, Yasmin, Karen - [Wood Chip Face](https://karenloanimation.files.wordpress.com/2018/06/woodchip-face.gif?w=770)
- * Group 4 - Yanisel, Bryan, Jimmy - [A Pair, Hallway](https://jpalencia473635359.files.wordpress.com/2018/06/shoegiff500.gif)
+ * Group 4 - Yanisel, Bryan, Jimmy - [A Pair](https://jpalencia473635359.files.wordpress.com/2018/06/shoegiff500.gif)
 ***
 ##### Assignment:
 * Share: Post your gifs.
