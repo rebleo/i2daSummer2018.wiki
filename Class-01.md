@@ -20,7 +20,7 @@
 * Rebecca - [Daria](http://www.mtv.com/episodes/z6hbif/daria-esteemsters-season-1-ep-101) - I liked Daria because it followed a typical sitcom format but there was no studio audience or laugh track. So you were never quite sure when to laugh, which was awkward - like high school actually was. 
 
 * [Harrison]
-* [Joanna]
+* [Joanna] - [Scooby Doo](https://www.youtube.com/watch?v=RNETUp-OTx8) - I used to watch Scooby Doo. I liked that it was about ghosts and mysteries so it was a bit scary. It was different than the other animations. I thought it was also funny how Scooby Doo was such a coward. I also liked trying to solve the mystery.
 * [Ashley]
 * [Karen]- [Aggretsuko](https://www.netflix.com/search?q=agg&jbv=80198505&jbp=0&jbr=0)- I like Aggretsuko because it is humorous and I can relate to the situations the main character faces. I also like the character designs it is simple, but the details make it more realistic.
 
