@@ -13,6 +13,6 @@ Welcome to the i2daSummer2018 wiki!
 * [Ashley]
 * [Jimmy]- ![](https://jpalencia98.tumblr.com/post/174580645990/self-portrait)
 * [Yanisel]![](https://yaniselramirez.files.wordpress.com/2018/06/img_0869.jpg)
-* [Michiko] 
+* [Michiko] -![](https://michikosa.files.wordpress.com/2018/06/michiko_photo_colored.jpg)
 * [Yougeeta]
 * [Nastaja]
