@@ -1,5 +1,6 @@
 #### Intro to Stop Motion
 ##### In Class
+* Screen + Discuss Group Gifs
 * Screening: Stop Motion
 * Principles 3 & 4: Staging & Straight Ahead Action and Pose to Pose
 * Storyboarding - Planing the Visual Narrative
