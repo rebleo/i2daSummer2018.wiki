@@ -4,7 +4,7 @@ Welcome to the i2daSummer2018 wiki!
 ### The Class: 
 * Professor Leopold - ![](http://oldobjectsnewideas.com/ida/summer2018/reb.jpg)
 * [Harrison]
-* [Joanna] ![](https://joannacruz65.wixsite.com/animation/single-post/2018/06/04/Portrait-Drawing)
+* [Joanna] 
 * [Ashley]
 * [Karen]- ![](https://karenloanimation.files.wordpress.com/2018/06/selfportrait.jpg?w=124&h=186)
 * [Bryan]
