@@ -28,7 +28,7 @@
 * [Konstantinos]
 * [Ashley]
 * [Jimmy]
-* [Yanisel]
+* [Yanisel][Teen Titans](https://youtu.be/Qci4dQxWq84) I like Teen Titans Go because apart from being full of comedy and childish stupidity I like their graphics and color choices. I like as well the combination of real-life footage overlapped by the cartoons.
 * [Michiko]
 * [Yougeeta]
 * [Nastaja]- [Family Guy](https://www.fox.com/family-guy/?cmpid=org=dcg::ag=360i::mc=cpc::src=google::cmp=foxweb::add=family_guy&gclid=Cj0KCQjwxtPYBRD6ARIsAKs1XJ7pvL4Kry4-BR2dd-hZ0tikgTbYGllAN0KeEeYBe88OCN2ABcVEF1UaAqBVEALw_wcB)- I can't help but enjoy the simplicity of the characters, the insanity of the plots and how each episode does not have to follow the next. I also like being able to see the contrast from the earlier episodes show how the animation has developed over time. 
