@@ -24,7 +24,7 @@
 * [Ashley]
 * [Karen]- [Aggretsuko](https://www.netflix.com/search?q=agg&jbv=80198505&jbp=0&jbr=0)- I like Aggretsuko because it is humorous and I can relate to the situations the main character faces. I also like the character designs it is simple, but the details make it more realistic.
 
-* [Vanessa]
+* Vanessa - [Persepolis](https://youtu.be/bT3iLJpdLRs) - This animated movie was a total contradiction to me at the time I watched it. I associated animation with carefree themes and this movie is very political. The play with the colors or lack thereof related to the emotions is very meaningful.
 * [Konstantinos]
 * [Ashley]
 * [Jimmy] - [Tokyo Ghoul](http://kissanime.ru/Anime/Tokyo-Ghoul) - I like Tokyo Ghoul because I love the concept of ghouls 
