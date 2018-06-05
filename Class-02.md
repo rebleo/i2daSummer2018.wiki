@@ -15,5 +15,5 @@
 ***
 ##### Assignment:
 * Share: Post your gifs.
-* Project 1 - An Animated Gif is due Thursday June 7.
+* Project 1 - Due Thursday June 7. In Photoshop - create a gif that consists of at least 5 discreet frames. This should be illustrated in some way - not photographed.
 ***
