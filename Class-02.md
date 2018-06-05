@@ -11,7 +11,7 @@
  * Group 1 - Name1, Name2, Name3 - [Our Great Pixelation Gif](http://www.mygreatlink.com)
  * Group 2 - Vanessa, Michiko, Priya - [The Backpack Race](https://qcpriyasingh.wixsite.com/portfolio/classwork?lightbox=dataItem-ji0p8r3x)
  * Group 3
- * Group 4
+ * Group 4 - Yanisel, Bryan, Jimmy -
 ***
 ##### Assignment:
 * Share: Post your gifs.
