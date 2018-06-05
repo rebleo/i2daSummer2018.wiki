@@ -12,7 +12,7 @@ Welcome to the i2daSummer2018 wiki!
 * [Konstantinos]
 * [Ashley]
 * [Jimmy] - ![](https://jpalencia98.tumblr.com/post/174580645990/king)
-* [Yaniesel]
+* [Yanisel]
 * [Michiko]
 * [Yougeeta]
 * [Nastaja]
