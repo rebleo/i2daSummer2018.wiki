@@ -7,7 +7,7 @@ Welcome to the i2daSummer2018 wiki!
 * [Joanna] - ![](https://joannacruzrejos.wixsite.com/qcportfolio/graphic-design-type-portrait?lightbox=dataItem-jhtz0o7g)
 * [Ashley]
 * [Karen]- ![](https://karenloanimation.files.wordpress.com/2018/06/selfportrait.jpg?w=124&h=186)
-* [Bryan]
+* [Bryan] (https://postimg.cc/image/mvgk4f03f/)
 * Vanessa - ![](https://vanevisual.files.wordpress.com/2018/06/selfportrait.jpg)
 * [Konstantinos] [image](https://kmoriatis.tumblr.com/image/174585955871)
 * [Ashley]
