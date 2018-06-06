@@ -6,7 +6,6 @@
 ***
 **Exercise**: Along with your group - storyboard out your stop motion project. Be prepared to show and discuss your work at the end of class.
 ***
-***
 
 ##### Assignment:
 * Watch: [The Little Island](https://www.youtube.com/watch?v=NXiC5PkT3Oo) (33 min) - Richard Williams, 1968
