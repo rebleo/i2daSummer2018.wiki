@@ -4,6 +4,7 @@
 * Principles 3 & 4: Staging & Straight Ahead Action and Pose to Pose
 * Screening: Stop Motion
 * Storyboarding - Planing the Visual Narrative
+* Work on Project 1 - Gifs
 
 ##### Assignment:
 * Do: Project 1 - Make An Animated Gif. It must be at least 5 discreet frames. Upload it to your blog. Post a link to the wiki below by 12pm tomorrow.
