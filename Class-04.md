@@ -2,6 +2,7 @@
 ##### In Class
 * Project 1 - Gif Discussion + Critique
 * Decide Stop Motion Groups + Field Trip to Klapper 108
+* Principles 5 & 6: Follow Through and Overlapping Action & Slow In and Slow Out
 * [DSLR](https://en.wikipedia.org/wiki/Digital_single-lens_reflex_camera) Demo
 
 
