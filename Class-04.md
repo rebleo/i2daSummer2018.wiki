@@ -1,6 +1,7 @@
 #### Project 1 Critique 
 ##### In Class
 * Project 1 - Gif Discussion + Critique
+* [DSLR](https://en.wikipedia.org/wiki/Digital_single-lens_reflex_camera) Demo
 * Decide Stop Motion Groups + Brainstorm
 
 ***
