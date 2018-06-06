@@ -6,7 +6,7 @@
 * Storyboarding - Planing the Visual Narrative
 
 ##### Assignment:
-* Do: Project 1 - Make An Animated Gif. It must be at least 5 discreet frames. Upload it to your blog. Post a link to the wiki below by 12pm the day of class.
+* Do: Project 1 - Make An Animated Gif. It must be at least 5 discreet frames. Upload it to your blog. Post a link to the wiki below by 12pm tomorrow.
 ***
 Project 1 - Animated Gif
 
