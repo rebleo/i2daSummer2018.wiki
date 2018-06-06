@@ -6,6 +6,8 @@
 * Storyboarding - Planing the Visual Narrative
 * Work on Project 1 - Gifs
 
+** [Making a Stop Motion in Premiere Notes](http://oldobjectsnewideas.com/ida/summer2018/class3.pdf)
+
 ##### Assignment:
 * Do: Project 1 - Make An Animated Gif. It must be at least 5 discreet frames. Upload it to your blog. Post a link to the wiki below by 12pm tomorrow.
 ***
