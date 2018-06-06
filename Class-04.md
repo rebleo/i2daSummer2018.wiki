@@ -1,8 +1,11 @@
 #### Stop Motion Studio
 ##### In Class
 * Project 1 - Gif Discussion + Critique
-* Work on Stop Motion Projects
+* Decide Stop Motion Groups + Brainstorm
 
+***
+**Exercise**: Along with your group - storyboard out your stop motion project. Be prepared to show and discuss your work at the end of class.
+***
 ***
 
 ##### Assignment:
