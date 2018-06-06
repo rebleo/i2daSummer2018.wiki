@@ -1,16 +1,13 @@
-#### Project 1 Critique 
+#### Project 2 - Stop Motion Critique 
 ##### In Class
-* Project 1 - Gif Discussion + Critique
-* Decide Stop Motion Groups + Field Trip to Klapper 108
-* [DSLR](https://en.wikipedia.org/wiki/Digital_single-lens_reflex_camera) Demo
+* Finish Editing + Exporting Stop Motion Projects
+* Stop Motion Critique 
+* Principles 5 & 6: Follow Through and Overlapping Action & Slow In and Slow Out
+* Screening: Intro 2 Motion Graphics
 
-
-***
-**Exercise**: Along with your group - storyboard out your stop motion project. Be prepared to show and pitch your work at the end of class.
-***
 
 ##### Assignment:
-* Watch: [The Little Island](https://www.youtube.com/watch?v=NXiC5PkT3Oo) (33 min) - Richard Williams, 1968
-* Share: Images from your favorite LI moments and a few sentences about what you see. 
-* Do: Work on your stop motion projects. Create or collect assets. Get familiar with your camera. If possible, start animating!
+* Watch: 
+* Share:  
+* Do: 
 ***
