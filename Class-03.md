@@ -15,4 +15,4 @@ Project 1 - Animated Gif
 
 * Rebecca - [My Great Gif Title](http://oldobjectsnewideas.com/ida/kanye.gif)
 * Karen- [Northern Lights](https://karenloanimation.files.wordpress.com/2018/06/northern-lights.gif?w=441&h=441)
-* Student2 
+* Nastaja- [Panda4life](https://nastaja342681017.wordpress.com/2018/06/06/11/)
