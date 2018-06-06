@@ -1,4 +1,4 @@
-#### Stop Motion Studio
+#### Project 1 Critique 
 ##### In Class
 * Project 1 - Gif Discussion + Critique
 * Decide Stop Motion Groups + Brainstorm
