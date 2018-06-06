@@ -6,7 +6,7 @@
 
 
 ***
-**Exercise**: Along with your group - storyboard out your stop motion project. Be prepared to show and discuss your work at the end of class.
+**Exercise**: Along with your group - storyboard out your stop motion project. Be prepared to show and pitch your work at the end of class.
 ***
 
 ##### Assignment:
