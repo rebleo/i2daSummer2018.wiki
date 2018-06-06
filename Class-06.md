@@ -7,7 +7,7 @@
 
 
 ##### Assignment:
-* Watch: 
+* Read: 
 * Share:  
 * Do: 
 ***
