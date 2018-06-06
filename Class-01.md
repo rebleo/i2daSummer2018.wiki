@@ -27,7 +27,7 @@
 * Vanessa - [Persepolis](https://youtu.be/bT3iLJpdLRs) - This animated movie was a total contradiction to me at the time I watched it. I associated animation with carefree themes and this movie is very political. The play with the colors or lack thereof related to the emotions is very meaningful.
 * [Konstantinos]
 * [Ashley]
-* bryan
+* [Bryan] - ( Rick and Morty )  Rick and Morty is a show that takes your mind to another world and makes you rethink what you just watch this show has everything from humor to hidden easter eggs that become conspiracy later on. ( https://www.youtube.com/watch?v=EBYsx1QWF9A)
 * [Jimmy] - [Tokyo Ghoul](http://kissanime.ru/Anime/Tokyo-Ghoul) - I like Tokyo Ghoul because I love the concept of ghouls 
  living amongst humans and not knowing. The show has its horror, action, drama, and weird/funny moments. It starts off slow but it definitely does pick up the pace eventually.
 * [Yanisel][Teen Titans](https://youtu.be/Qci4dQxWq84) I like Teen Titans Go because apart from being full of comedy and childish stupidity I like their graphics and color choices. I like as well the combination of real-life footage overlapped by the cartoons.
