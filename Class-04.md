@@ -1,8 +1,9 @@
 #### Project 1 Critique 
 ##### In Class
 * Project 1 - Gif Discussion + Critique
+* Decide Stop Motion Groups + Field Trip to Klapper 108
 * [DSLR](https://en.wikipedia.org/wiki/Digital_single-lens_reflex_camera) Demo
-* Decide Stop Motion Groups + Brainstorm
+
 
 ***
 **Exercise**: Along with your group - storyboard out your stop motion project. Be prepared to show and discuss your work at the end of class.
