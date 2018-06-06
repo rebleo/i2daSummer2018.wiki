@@ -12,5 +12,5 @@
 ##### Assignment:
 * Watch: [The Little Island](https://www.youtube.com/watch?v=NXiC5PkT3Oo) (33 min) - Richard Williams, 1968
 * Share: Images from your favorite LI moments and a few sentences about what you see. 
-* Do: Finish your stop motion projects.
+* Do: Work on your stop motion projects. Create or collect assets. Get familiar with your camera. If possible, start animating!
 ***
