@@ -8,6 +8,5 @@
 
 ##### Assignment:
 * Read: 
-* Share:  
-* Do: 
+* Share:   
 ***
