@@ -1,8 +1,8 @@
 #### Intro to Stop Motion
 ##### In Class
 * Screen + Discuss [Group Gifs](https://github.com/rebleo/i2daSummer2018/wiki/Class-02)
-* Screening: Stop Motion
 * Principles 3 & 4: Staging & Straight Ahead Action and Pose to Pose
+* Screening: Stop Motion
 * Storyboarding - Planing the Visual Narrative
 
 ##### Assignment:
