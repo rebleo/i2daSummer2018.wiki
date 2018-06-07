@@ -25,3 +25,4 @@ Project 1 - Animated Gif
 * Priya - [Bounce](https://qcpriyasingh.wixsite.com/portfolio/classwork?lightbox=dataItem-ji4p4thg)
 * Yanisel- [Dance](https://www.tumblr.com/dashboard)
 * konstantinos - [fight](kmoriatis.tumblr.com)
+* Yasmin - [Clay3](yazcona.wordpress.com/2018/06/07/clay3/)
