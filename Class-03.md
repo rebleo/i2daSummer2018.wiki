@@ -5,7 +5,7 @@
 * Screening: Stop Motion
 * Storyboarding - Planing the Visual Narrative
 * Work on Project 1 - Gifs
-
+** [Class Notes](http://oldobjectsnewideas.com/ida/summer2018/class3.pdf)
 ** [Making a Stop Motion in Premiere Notes](http://oldobjectsnewideas.com/ida/summer2018/stopMotion.pdf)
 
 ##### Assignment:
