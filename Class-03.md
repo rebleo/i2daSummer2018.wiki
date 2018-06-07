@@ -24,5 +24,5 @@ Project 1 - Animated Gif
 * Bryan - [catch](https://sleeppyy1.wordpress.com/blog/)
 * Priya - [Bounce](https://qcpriyasingh.wixsite.com/portfolio/classwork?lightbox=dataItem-ji4p4thg)
 * Yanisel- [Dance](https://www.tumblr.com/dashboard)
-* konstantinos - [fight](kmoriatis.tumblr.com)
+* konstantinos - [fight](https://kmoriatis.tumblr.com/image/174646514376)
 * Yasmin - [Clay3](yazcona.wordpress.com/2018/06/07/clay3/)
