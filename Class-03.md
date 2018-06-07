@@ -23,6 +23,6 @@ Project 1 - Animated Gif
 * Joanna - [Dancing](https://joannacruzrejos.wixsite.com/qcportfolio/copy-of-graphic-design-i)
 * Bryan - [catch](https://sleeppyy1.wordpress.com/blog/)
 * Priya - [Bounce](https://qcpriyasingh.wixsite.com/portfolio/classwork?lightbox=dataItem-ji4p4thg)
-* Yanisel- [Dance](https://www.tumblr.com/dashboard)
+* Yanisel- [Dance](https://yaniselramirez.tumblr.com)
 * konstantinos - [fight](https://kmoriatis.tumblr.com/image/174646514376)
 * Yasmin - [Clay3](yazcona.wordpress.com/2018/06/07/clay3/)
