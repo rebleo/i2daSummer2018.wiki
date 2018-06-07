@@ -18,3 +18,4 @@ Project 1 - Animated Gif
 * Nastaja- [Panda4life](https://nastaja342681017.wordpress.com/2018/06/06/11/)
 * Vanessa - [Falling balls](https://vanevisual.files.wordpress.com/2018/06/project1.gif)
 * Michiko - [A Girl in the Rain](https://michikosa.files.wordpress.com/2018/06/raingirl3.gif)
+* Jimmy - [Space](https://jpalencia473635359.files.wordpress.com/2018/06/space2.gif)
