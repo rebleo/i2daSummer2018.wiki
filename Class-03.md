@@ -23,3 +23,4 @@ Project 1 - Animated Gif
 * Joanna - [Dancing](https://joannacruzrejos.wixsite.com/qcportfolio/copy-of-graphic-design-i)
 * Bryan - [catch](https://sleeppyy1.wordpress.com/blog/)
 * Priya - [Bounce](https://qcpriyasingh.wixsite.com/portfolio/classwork?lightbox=dataItem-ji4p4thg)
+* Yanisel- [Dance](https://www.tumblr.com/dashboard)
