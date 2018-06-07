@@ -13,5 +13,6 @@
 ##### Assignment:
 * Watch: [The Little Island](https://www.youtube.com/watch?v=NXiC5PkT3Oo) (33 min) - Richard Williams, 1968
 * Share: Images from your favorite LI moments and a few sentences about what you see. 
+* Read: [The Animator's Survival Kit](https://drive.google.com/file/d/1PX7XjzBXDYkrpHiofUbDwye1FRzIVxqj/view) - Richard Williams, 2001. pages 35-39 + 47-68
 * Do: Work on your stop motion projects. Create or collect assets. Get familiar with your camera. If possible, start animating!
 ***
