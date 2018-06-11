@@ -10,4 +10,5 @@
 * Share: Upload your stop motion projects to [Vimeo](http://vimeo.com) and post a link to it below. 
 ***
 
+##### Stop Motion Projects:
 * Bryan, Karen + Jimmy - [Our Great Project Title](http://www.vimeo.com)
