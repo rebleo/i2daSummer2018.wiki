@@ -17,4 +17,4 @@
 * Do: Work on your stop motion projects. Create or collect assets. Get familiar with your camera. If possible, start animating!
 ***
 
-* Michiko [Share](https://michikosa.wordpress.com/2018/06/11/class-4-the-little-island/)
+* Michiko: [Share](https://michikosa.wordpress.com/2018/06/11/class-4-the-little-island/)
