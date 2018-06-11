@@ -6,6 +6,6 @@
 
 
 ##### Assignment:
-* Read: 
+* Read: Richard Williams - [Animator's Survival Guide](http://oldobjectsnewideas.com/_reading/richardWilliams.pdf)
 * Share:   
 ***
