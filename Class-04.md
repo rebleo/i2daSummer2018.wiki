@@ -22,4 +22,4 @@
 * Priya: [The Little Island](https://qcpriyasingh.wixsite.com/portfolio/blog/the-little-island-an-animator-s-view)
 * Dinesh: [The Little Island](https://wp.me/p9Zmex-3)
 * Nastaja: [The little Island](https://wordpress.com/post/nastaja342681017.wordpress.com/13)
-* Konstantinos : (kmoriatis.tumblr.com)
+* Konstantinos : 
