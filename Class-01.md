@@ -1,3 +1,6 @@
+### Monday June 4
+***
+
 #### Introduction to Intro to Digital Animation!
 ##### In Class:
 * Intro to Course, Class & Instructor
