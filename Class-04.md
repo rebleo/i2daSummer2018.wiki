@@ -1,3 +1,6 @@
+### Thursday June 7
+***
+
 #### Project 1 Critique 
 ##### In Class
 * Project 1 - Gif Discussion + Critique
