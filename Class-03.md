@@ -1,3 +1,6 @@
+### Wednesday June 6
+***
+
 #### Intro to Stop Motion
 ##### In Class
 * Screen + Discuss [Group Gifs](https://github.com/rebleo/i2daSummer2018/wiki/Class-02)
