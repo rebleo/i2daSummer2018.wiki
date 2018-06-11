@@ -5,4 +5,4 @@
 ***
 
 ##### Assignment:
-* Work on Project 2 - Stop Motion. Be prepared to finish editing, exporting and uploading your video files to [Vimeo](http://vimeo.com) in first half of class tomorrow. Be prepared to critique everyone's work. 
+* Work on Project 2 - Stop Motion. Be prepared to finish editing + exporting in first half of class tomorrow. Bring a flash or hard drive in order to project your final projects on the big screen.
