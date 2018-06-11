@@ -19,3 +19,4 @@
 
 * Michiko: [Share](https://michikosa.wordpress.com/2018/06/11/class-4-the-little-island/)
 * Bryan [Little Island](https://sleeppyy1.wordpress.com/little-island/)
+* Priya [The Little Island](https://qcpriyasingh.wixsite.com/portfolio/blog/the-little-island-an-animator-s-view)
