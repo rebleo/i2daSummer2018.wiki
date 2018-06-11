@@ -2,6 +2,7 @@
 ##### In Class
 * Finish Editing + Exporting Stop Motion Projects
 * Stop Motion Critique 
+* Principles #7 - Arc + #8 Secondary Action
 * Screening: Intro 2 Motion Graphics
 
 
