@@ -1,3 +1,6 @@
+### Monday June 18
+***
+
 #### Digital Collage
 ##### In Class
 * Go Over SStB homework
