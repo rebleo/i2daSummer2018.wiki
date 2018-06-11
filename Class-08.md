@@ -8,7 +8,7 @@
 * AE Concepts: Mattes, Blending Modes + Keying)
 
 ***
-**Exercise**: 
+**Exercise**: Start AE project 1
 ***
 
 ##### Assignment:
