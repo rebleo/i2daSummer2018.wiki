@@ -1,3 +1,6 @@
+### Tuesday June 5
+***
+
 #### Animating w/ Photoshop
 ##### In Class
 * Assignment Discussion
