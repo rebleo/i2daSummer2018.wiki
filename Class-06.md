@@ -6,10 +6,12 @@
 * Principles #7 - Arc + #8 Secondary Action
 * Screening: Shapes Moving in Space
 
+##### Exercise: In your sketchbook create a character using only geometric primitives. Think of ways it can move that will be expressive. Make it simple! In photoshop, using layers - create your character.
+
 ##### Assignment:
 * Read: Richard Williams - [Animator's Survival Guide](http://oldobjectsnewideas.com/_reading/richardWilliams.pdf) pages 35-39 + 47-68
 * Share: Upload your stop motion projects to [Vimeo](http://vimeo.com) and post a link to it below. 
-* Do: In your sketchbook create a character using only geometric primitives. Think of ways it can move that will be expressive. Make it simple! You'll create it in Photoshop and will begin animating it in AE tomorrow. 
+* Do: Finish creating your character in PS. 
 ***
 
 ##### Stop Motion Projects:
