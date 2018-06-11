@@ -7,7 +7,7 @@
 * Screening: Shapes Moving in Space
 
 ##### Exercise: 
-In your sketchbook create a character using only geometric primitives. Think of ways it can move that will be expressive. Make it simple! In photoshop, using layers - create your character.
+In your sketchbook create a character ([or characters](https://www.youtube.com/watch?v=5Oe_9yJcloI)) using only geometric primitives. Think of ways it can move that will be expressive. Make it simple! In photoshop, using layers - create your character.
 
 ##### Assignment:
 * Read: Richard Williams - [Animator's Survival Guide](http://oldobjectsnewideas.com/_reading/richardWilliams.pdf) pages 35-39 + 47-68
