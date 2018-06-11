@@ -7,7 +7,7 @@
 * Intro to After Effects
 
 ***
-**Exercise**: 
+**Exercise**: Quickly create your character with layers in Photoshop. Save the PS file + import it as a composition in AE. Create a 5 second animation illustrating your character. 
 ***
 
 ##### Assignment:
