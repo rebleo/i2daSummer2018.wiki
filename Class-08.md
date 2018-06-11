@@ -1,3 +1,6 @@
+### Thursday June 14
+***
+
 #### Image Compositing
 ##### In Class
 * Principles #11 Solid Drawing + #12 Appeal
