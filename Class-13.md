@@ -1,4 +1,4 @@
-#### Image Compositing
+### Monday June 25
 ##### In Class
 * 
 *
