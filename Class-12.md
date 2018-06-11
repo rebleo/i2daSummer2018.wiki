@@ -1,4 +1,4 @@
-### Wednesday June 20
+### Thursday June 21
 ##### In Class
 * 
 *
