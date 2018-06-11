@@ -16,3 +16,5 @@
 * Share: Images from your favorite LI moments and - using vocabulary + concepts from the reading explain what you see in terms of the principles of animation.  
 * Do: Work on your stop motion projects. Create or collect assets. Get familiar with your camera. If possible, start animating!
 ***
+
+* Michiko [Share](https://michikosa.wordpress.com/2018/06/11/class-4-the-little-island/)
