@@ -1,5 +1,5 @@
 #### Project 2 - Stop Motion Critique 
-
+#### Tuesday June 12
 ##### In Class
 * Finish Editing + Exporting Stop Motion Projects
 * Stop Motion Critique 
