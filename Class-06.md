@@ -23,4 +23,4 @@ In your sketchbook create a character ([or characters](https://www.youtube.com/w
 * Harris, Yanisel Konstantinos [Legos vs Pops](https://vimeo.com/274740625)
 * [HARRIS, YANISEL, KONSTANTINOS](https://vimeo.com/274740326) 
   * [Version 2.0](https://vimeo.com/274740625)
-* Nastaja, Vanessa, Joanna, Priya - [Icarus](https://vimeo.com/274768659]
+* Nastaja, Vanessa, Joanna, Priya - [Icarus](https://vimeo.com/274768659)
