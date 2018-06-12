@@ -29,5 +29,5 @@
 * Karen: [The Little Island](https://karenloanimation.wordpress.com/2018/06/11/the-little-island/)
 * Yanisel: [Time Lapse ](https://yaniselramirez.tumblr.com/)I like how by changing the colors of the three man i was able to tell that time was passing as well as the days from turning the sun around and making it dark
 * Vanessa: [Favorite Moments LI](https://vanevisual.wordpress.com/2018/06/12/favorite-moments-from-the-little-island-by-richard-williams-1958/)
-* Joanna: [The Little Island] (https://joannacruz65.wixsite.com/animation/single-post/2018/06/12/The-Little-Island) I like the moment when the good and beauty characters confront each other and become monsters. This is ironic as they become bad and ugly, which is the opposite of what they are supposed to be. Overall, I like how this animation portraits people and their fixed ideas or beliefs in a clear but lighthearted and funny animation.
+* Joanna: [The Little Island](https://joannacruz65.wixsite.com/animation/single-post/2018/06/12/The-Little-Island) I like the moment when the good and beauty characters confront each other and become monsters. This is ironic as they become bad and ugly, which is the opposite of what they are supposed to be. Overall, I like how this animation portraits people and their fixed ideas or beliefs in a clear but lighthearted and funny animation.
  
