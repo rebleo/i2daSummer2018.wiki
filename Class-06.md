@@ -19,4 +19,4 @@ In your sketchbook create a character ([or characters](https://www.youtube.com/w
 ##### Stop Motion Projects:
 * Bryan, Karen + Jimmy - [TheLastRace](https://vimeo.com/274754008)
 * Dinesh, Yasmin, Michiko - [A Day at the Park](https://vimeo.com/274757125)
-* [Harris, Yanisel Konstantinos](https://vimeo.com/274740625)
+* Harris, Yanisel Konstantinos [Legos vs Pops](https://vimeo.com/274740625)
