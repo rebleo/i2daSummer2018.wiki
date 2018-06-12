@@ -17,6 +17,6 @@ In your sketchbook create a character ([or characters](https://www.youtube.com/w
 ***
 
 ##### Stop Motion Projects:
-* Bryan, Karen + Jimmy - [Our Great Project Title](http://www.vimeo.com)
+* Bryan, Karen + Jimmy - [TheLastRace](https://vimeo.com/274754008)
 * 
 * 
