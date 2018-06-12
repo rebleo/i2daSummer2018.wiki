@@ -5,7 +5,8 @@
 * Stop Motion Critique 
 * Principles #7 - Arc + #8 Secondary Action
 * Screening: Shapes Moving in Space
-* Demo: Intro to Compositions + Shape Layers in After Effects 
+* Demo: Intro to Compositions + Layers in After Effects 
+* [Class Notes](http://oldobjectsnewideas.com/ida/summer2018/)
 
 ##### Exercise: 
 In your sketchbook create a character ([or characters](https://www.youtube.com/watch?v=5Oe_9yJcloI)) using only geometric primitives. Think of ways it can move that will be expressive. Make it simple! In photoshop, using layers - create your character.
