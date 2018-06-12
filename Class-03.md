@@ -30,4 +30,4 @@ Project 1 - Animated Gif
 * konstantinos - [fight](https://kmoriatis.tumblr.com/image/174646514376)
 * Yasmin - [Clay3](http://yazcona.wordpress.com/2018/06/07/clay3/)
 * Yasmin [two](http://yazcona.wordpress.com/2018/06/07/two-work/)
-* Dinesh - [Earth] (https://wp.me/p9Zmex-s)
+* Dinesh - [Earth](https://wp.me/p9Zmex-s)
