@@ -28,3 +28,4 @@
 * Konstantinos : (https://kmoriatis.tumblr.com/)
 * Karen: [The Little Island](https://karenloanimation.wordpress.com/2018/06/11/the-little-island/)
 * Yanisel: [Time Lapse ](https://yaniselramirez.tumblr.com/)I like how by changing the colors of the three man i was able to tell that time was passing as well as the days from turning the sun around and making it dark
+* Vanessa: [Favorite Moments LI](https://vanevisual.wordpress.com/2018/06/12/favorite-moments-from-the-little-island-by-richard-williams-1958/)
