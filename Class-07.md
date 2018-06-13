@@ -24,3 +24,4 @@ Take a screen shot of your character. Post by your name below. AND if you have a
 * Jimmy - [Joel](https://jpalencia473635359.files.wordpress.com/2018/06/screenshot-97.png)
 * Karen - [Square](https://karenloanimation.files.wordpress.com/2018/06/screen-shot-2018-06-13-at-4-31-33-pm.png)
 * Vanessa - [Character](https://vanevisual.files.wordpress.com/2018/06/character1.jpg)
+* Yasmin - (https://wordpress.com/post/yazcona.wordpress.com/28)
