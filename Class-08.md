@@ -8,11 +8,11 @@
 * AE Concepts: Mattes, Blending Modes + Keying
 
 ***
-**Exercise**: Start AE project 1
+**Exercise**: Finish your character animations. Upload to Vimeo and post by your name below. 
 ***
 
 ##### Assignment:
 * Watch: [Sita Sings the Blues](http://www.sitasingstheblues.com/watch.html) (81 minutes) - Nina Paley, 2009
 * Share: Images from your favorite SStB moments and a few sentences about what you see. 
-* Do: 
+* Do: Finish your character animations. Upload to Vimeo and post by your name below.
 ***
