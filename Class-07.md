@@ -21,3 +21,4 @@ Take a screen shot of your character. Post by your name below. AND if you have a
 * Priya - [Thingy](https://qcpriyasingh.wixsite.com/portfolio/classwork?lightbox=dataItem-jidjgjvo)
 * Yanisel - [Snowman](https://yaniselramirez.tumblr.com/image/174861340047)
 * Dinesh - [Red](https://wp.me/p9Zmex-w)
+* Jimmy - ![Joel](https://jpalencia473635359.files.wordpress.com/2018/06/screenshot-97.png)
