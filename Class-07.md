@@ -15,5 +15,6 @@ Take a screen shot of your character. Post by your name below.
 
 ***
 * Rebecca - [Greenie](http://oldobjectsnewideas.com/ida/summer2018/greenDude.png)
+* A Student
 * Next Student 
-* then another student
+* Then Another Student
