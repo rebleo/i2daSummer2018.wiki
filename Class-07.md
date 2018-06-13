@@ -7,9 +7,11 @@
 * Intro to After Effects - importing files, creating compositions, shape layers + keyframes
 
 ***
-**Exercise**: Import your PS file as a composition in AE. Create a 5 second animation illustrating your character. Due: tbd
+**Exercise**: Import your PS file as a composition in AE. Create a 5 second animation illustrating your character.
 ***
 
 ##### Assignment:
+Finish your character animations - upload to Vimeo or take a screen shot. Post by your name below.
 
 ***
+* 
