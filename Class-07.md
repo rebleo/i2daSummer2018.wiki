@@ -18,3 +18,4 @@ Take a screen shot of your character. Post by your name below. AND if you have a
 * A Student
 * Next Student 
 * Then Another Student
+* Priya - [Thingy](https://qcpriyasingh.wixsite.com/portfolio/classwork?lightbox=dataItem-jidjgjvo)
