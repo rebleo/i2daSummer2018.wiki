@@ -5,7 +5,7 @@
 ##### In Class
 * Principles #11 Solid Drawing + #12 Appeal
 * Screening (Digital) Image Compositing
-* AE Concepts: Mattes, Blending Modes + Keying)
+* AE Concepts: Mattes, Blending Modes + Keying
 
 ***
 **Exercise**: Start AE project 1
