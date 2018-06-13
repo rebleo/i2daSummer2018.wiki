@@ -11,7 +11,7 @@
 ***
 
 ##### Assignment:
-Take a screen shot of your character. Post by your name below. AND if you have an AE question - post a screen shot of your interface with the issue you are having. 
+Take a screen shot of your character. Post by your name below. AND if you have an AE question - post a screen shot of your interface with a short description of the issue you are having. 
 
 ***
 * Rebecca - [Greenie](http://oldobjectsnewideas.com/ida/summer2018/greenDude.png)
