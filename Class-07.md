@@ -14,7 +14,7 @@
 Take a screen shot of your character. Post by your name below. AND if you have an AE question - post a screen shot of your interface with a short description of the issue you are having. 
 
 ***
-* Rebecca - [Greenie](http://oldobjectsnewideas.com/ida/summer2018/greenDude.png)
+* Rebecca - [Greenie](http://oldobjectsnewideas.com/ida/summer2018/greenDude.png) + [???](http://oldobjectsnewideas.com/ida/summer2018/gui.png) How can I get rid of these extra keyframes - I don't know what they are doing.
 * A Student
 * Next Student 
 * Then Another Student
