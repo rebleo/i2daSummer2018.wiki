@@ -22,3 +22,4 @@ Take a screen shot of your character. Post by your name below. AND if you have a
 * Yanisel - [Snowman](https://yaniselramirez.tumblr.com/image/174861340047)
 * Dinesh - [Red](https://wp.me/p9Zmex-w)
 * Jimmy - [Joel](https://jpalencia473635359.files.wordpress.com/2018/06/screenshot-97.png)
+* Karen - [Square](https://karenloanimation.files.wordpress.com/2018/06/screen-shot-2018-06-13-at-4-31-33-pm.png)
