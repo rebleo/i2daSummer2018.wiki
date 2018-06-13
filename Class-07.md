@@ -11,7 +11,9 @@
 ***
 
 ##### Assignment:
-Finish your character animations - upload to Vimeo or take a screen shot. Post by your name below.
+Take a screen shot of your character. Post by your name below.
 
 ***
-* 
+* Rebecca - [Greenie](http://oldobjectsnewideas.com/ida/summer2018/greenDude.png)
+* Next Student 
+* then another student
