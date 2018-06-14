@@ -20,7 +20,7 @@
 * Michiko: 
 * Bryan 
 * Priya: 
-* Dinesh: 
+* Dinesh: [Red](https://vimeo.com/275143060)
 * Nastaja: 
 * Konstantinos
 * Karen:
