@@ -3,6 +3,6 @@
 Work on Final Projects
 
 ##### Assignment:
-* Share: Screenshot or some process of your final. 
+* Share: Screenshot or some process footage of your final. 
 * Do: Work on Final Projects
 ***
