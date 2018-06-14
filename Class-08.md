@@ -18,7 +18,7 @@ Character Animations:
 * Konstantinos [eggy](https://vimeo.com/275143127)
 * Karen: [Square](https://vimeo.com/275133014)
 * Vanessa: [Character](https://vimeo.com/275140955)
-
+* Jimmy : [Joel](https://vimeo.com/275145420)
 ***
 
 ##### Assignment:
