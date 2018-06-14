@@ -16,8 +16,6 @@ Take a screen shot of your character. Post by your name below. AND if you have a
 ***
 * Rebecca - [Greenie](http://oldobjectsnewideas.com/ida/summer2018/greenDude.png) + [???](http://oldobjectsnewideas.com/ida/summer2018/gui.png) How can I get rid of these extra keyframes - I don't know what they are doing.
 * Harris - [Redhead](https://animation938000383.wordpress.com/ps-character/)
-* Next Student 
-* Then Another Student
 * Priya - [Thingy](https://qcpriyasingh.wixsite.com/portfolio/classwork?lightbox=dataItem-jidjgjvo)
 * Yanisel - [Snowman](https://yaniselramirez.tumblr.com/image/174861340047)
 * Dinesh - [Red](https://wp.me/p9Zmex-w)
