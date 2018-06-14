@@ -28,3 +28,4 @@ Take a screen shot of your character. Post by your name below. AND if you have a
 * Konstantinos [Eggy](https://kmoriatis.tumblr.com/image/174867821216)
 * Michiko - [Apple](https://michikosa.wordpress.com/2018/06/13/class5_character/)
 * Nastaja - [Mr. Pinky](https://nastaja342681017.wordpress.com/2018/06/14/mr-pinky)
+* Joanna - [Geo] (https://joannacruz65.wixsite.com/animation/single-post/2018/06/14/Geometric-Animation-character)
