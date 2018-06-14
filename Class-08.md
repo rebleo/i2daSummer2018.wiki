@@ -17,3 +17,15 @@
 * Do: Think of at least three ideas for project 3. Sketch them out in your sketchbook. 
 
 ***
+##### Project 3 - AE:
+* Make an animation using the tools + techniques we learned in class in AE. Must be at least 10 seconds with sound. 
+
+* You can: animate imported stills (PNGs, JPGs, TIFFs, etc), found live action footage, create your own live action footage, import layers from Adobe Photoshop, Illustrator, or Animate.
+
+* Some examples from previous semesters:
+ * 1. Taking a snippet of a music video and adding a few new surprises using the
+rotobrush and other tools
+ * 2. Creating separate layers in Adobe Photoshop, Illustrator, or Animate to create a
+“puppet” (separate layers for each characters limbs, and animating them)
+  * 3. Just mess around/ explore different effects and apply them to layers in an interesting
+way!
