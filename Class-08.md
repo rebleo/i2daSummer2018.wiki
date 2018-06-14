@@ -22,7 +22,7 @@
 * Priya: 
 * Dinesh: [Red](https://vimeo.com/275143060)
 * Nastaja: 
-* Konstantinos
+* Konstantinos [eggy](https://vimeo.com/275143127)
 * Karen:
 
 ***
