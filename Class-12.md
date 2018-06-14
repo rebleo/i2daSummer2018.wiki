@@ -1,6 +1,6 @@
 ### Thursday June 21
 ##### In Class
-* 
+* Pitch final project ideas. Show storyboards.
 *
 * 
 
