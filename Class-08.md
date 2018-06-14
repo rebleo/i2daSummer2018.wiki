@@ -16,6 +16,7 @@ Character Animations:
 * Nastaja: 
 * Konstantinos [eggy](https://vimeo.com/275143127)
 * Karen: [Square](https://vimeo.com/275133014)
+* Vanessa: [Character](https://vimeo.com/275140955)
 
 ***
 
