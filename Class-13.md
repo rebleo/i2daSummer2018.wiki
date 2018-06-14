@@ -1,15 +1,8 @@
 ### Monday June 25
 ##### In Class
-* 
-*
-* 
-
-***
-**Exercise**: 
-***
+Work on Final Projects
 
 ##### Assignment:
-* Watch: 
-* Share:  
-* Do: 
+* Share: Screenshot or some process of your final. 
+* Do: Work on Final Projects
 ***
