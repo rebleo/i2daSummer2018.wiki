@@ -6,7 +6,7 @@
 * Go Over SStB homework
 * Principles #11 Solid Drawing + #12 Appeal
 * Screening Digital Collage
-* AE Concepts: Pupetting
+* AE Concepts: Pupets, Lights + Camera
 
 ***
 **Exercise**: 
