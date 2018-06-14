@@ -15,7 +15,7 @@ Character Animations:
 * Dinesh: [Red](https://vimeo.com/275143060)
 * Nastaja: 
 * Konstantinos [eggy](https://vimeo.com/275143127)
-* Karen:[Square](https://vimeo.com/275133014)
+* Karen: [Square](https://vimeo.com/275133014)
 
 ***
 
