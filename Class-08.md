@@ -10,7 +10,7 @@
 **Exercise**: Finish your character animations. Upload to Vimeo and post by your name below. 
 Character Animations:
 * Michiko: [Hop](https://vimeo.com/275137644)
-* Bryan 
+* Bryan [red man in space](https://vimeo.com/275145748)
 * Harris: [Redhead](https://vimeo.com/275144586)
 * Priya: [Thingy](https://vimeo.com/275144046)
 * Dinesh: [Red](https://vimeo.com/275143060)
