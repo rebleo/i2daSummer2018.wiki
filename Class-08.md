@@ -8,7 +8,7 @@
 
 ***
 **Exercise**: Finish your character animations. Upload to Vimeo and post by your name below. 
-
+Character Animations:
 * Michiko: 
 * Bryan 
 * Priya: [Thingy](https://vimeo.com/275144046)
