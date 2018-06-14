@@ -9,7 +9,7 @@
 * AE Concepts: Pupets, Lights + Camera
 
 ***
-**Exercise**: 
+**Exercise**: Work on project 3. 
 ***
 
 ##### Assignment:
