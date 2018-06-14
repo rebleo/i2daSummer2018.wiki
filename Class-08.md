@@ -8,6 +8,15 @@
 
 ***
 **Exercise**: Finish your character animations. Upload to Vimeo and post by your name below. 
+Character Animations:
+* Michiko: 
+* Bryan 
+* Priya: [Thingy](https://vimeo.com/275144046)
+* Dinesh: [Red](https://vimeo.com/275143060)
+* Nastaja: 
+* Konstantinos [eggy](https://vimeo.com/275143127)
+* Karen:
+
 ***
 
 ##### Assignment:
@@ -16,14 +25,7 @@
 * Read: Rune Madsen’s [Intro to Color Theory](https://programmingdesignsystems.com/color/a-short-history-of-color-theory/index.html) and [Color Models + Color Spaces](https://programmingdesignsystems.com/color/color-models-and-color-spaces/index.html) (ignore the Color in P5.js section at the end)
 * Do: Think of at least three ideas for [project 3](https://github.com/rebleo/i2daSummer2018/wiki/Class-08#project-3---ae). Sketch them out in your sketchbook. 
 
-##### Home Work:
-* Michiko: 
-* Bryan 
-* Priya: [Thingy](https://vimeo.com/275144046)
-* Dinesh: [Red](https://vimeo.com/275143060)
-* Nastaja: 
-* Konstantinos [eggy](https://vimeo.com/275143127)
-* Karen:
+
 
 ***
 ##### Project 3 - AE:
