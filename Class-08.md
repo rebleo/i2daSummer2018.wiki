@@ -27,7 +27,7 @@
 
 ***
 ##### Project 3 - AE:
-Make an animation using the tools + techniques we learned in class in AE. Must be at least 10 seconds with sound. 
+Make an animation using the tools + techniques we learned in class in AE. Must be at least 10 seconds with sound and include at least 5 layers all animated. 
 
 You can: animate imported stills (PNGs, JPGs, TIFFs, etc), found live action footage, create your own live action footage, import layers from Adobe Photoshop, Illustrator, or Animate.
 
