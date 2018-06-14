@@ -9,7 +9,7 @@
 * AE Concepts: Pupets, Lights + Camera
 
 ***
-**Exercise**: Work on project 3. 
+**Exercise**: In pairs - discuss your ideas for project 3. You will then present your partner's project 3 ideas to the class.
 ***
 
 ##### Assignment:
