@@ -9,7 +9,7 @@
 ***
 **Exercise**: Finish your character animations. Upload to Vimeo and post by your name below. 
 Character Animations:
-* Michiko: 
+* Michiko: [Hop](https://vimeo.com/275137644)
 * Bryan 
 * Priya: [Thingy](https://vimeo.com/275144046)
 * Dinesh: [Red](https://vimeo.com/275143060)
