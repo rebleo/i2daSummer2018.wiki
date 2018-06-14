@@ -11,6 +11,7 @@
 Character Animations:
 * Michiko: [Hop](https://vimeo.com/275137644)
 * Bryan 
+* Harris: [Redhead](https://vimeo.com/275144586)
 * Priya: [Thingy](https://vimeo.com/275144046)
 * Dinesh: [Red](https://vimeo.com/275143060)
 * Nastaja: 
