@@ -1,11 +1,10 @@
 ### Thursday June 21
 ##### In Class
 * Pitch final project ideas. Show storyboards.
-*
 * 
 
 ***
-**Exercise**: 
+**Exercise**: Work on Final Projects
 ***
 
 ##### Assignment:
