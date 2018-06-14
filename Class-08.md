@@ -22,7 +22,8 @@
 * Priya: 
 * Dinesh: 
 * Nastaja: 
-* Konstantinos 
+* Konstantinos
+* Karen:
 
 ***
 ##### Project 3 - AE:
