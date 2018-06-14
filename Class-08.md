@@ -14,7 +14,7 @@ Character Animations:
 * Harris: [Redhead](https://vimeo.com/275144586)
 * Priya: [Thingy](https://vimeo.com/275144046)
 * Dinesh: [Red](https://vimeo.com/275143060)
-* Nastaja: 
+* Nastaja: [Mr.Pink](https://vimeo.com/275149397)
 * Konstantinos [eggy](https://vimeo.com/275143127)
 * Karen: [Square](https://vimeo.com/275133014)
 * Vanessa: [Character](https://vimeo.com/275140955)
