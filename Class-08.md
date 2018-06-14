@@ -19,7 +19,7 @@ Character Animations:
 * Karen: [Square](https://vimeo.com/275133014)
 * Vanessa: [Character](https://vimeo.com/275140955)
 * Jimmy : [Joel](https://vimeo.com/275145420)
-* Joanna: [Greenie](https://youtu.be/GAoBiyxs72Q)
+* Joanna: [Geo](https://youtu.be/GAoBiyxs72Q)
 * Yasmin: [meao](https://vimeo.com/275149924)
 ***
 
