@@ -21,6 +21,7 @@ Character Animations:
 * Jimmy : [Joel](https://vimeo.com/275145420)
 * Joanna: [Geo](https://youtu.be/GAoBiyxs72Q)
 * Yasmin: [meao](https://vimeo.com/275149924)
+* Yanisel: [snowman](https://yaniselramirez.tumblr.com/)
 ***
 
 ##### Assignment:
