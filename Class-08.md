@@ -33,7 +33,7 @@ Character Animations:
 * Yasmin
 * Joanna
 * Karen: [SStB](https://karenloanimation.wordpress.com/2018/06/14/sstb/)
-*
+* Jimmy: [SSTB](https://wordpress.com/read/feeds/83494621/posts/1894271760)
 
 ***
 ##### Project 3 - AE:
