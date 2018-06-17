@@ -32,7 +32,7 @@ Character Animations:
 
 * Yasmin
 * Joanna
-*
+* Karen:[SStB](https://karenloanimation.wordpress.com/2018/06/14/sstb/)
 *
 
 ***
