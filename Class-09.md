@@ -6,10 +6,10 @@
 * Go Over SStB homework
 * Principles #11 Solid Drawing + #12 Appeal
 * Screening Digital Collage
-* AE Concepts: Pupets, Lights + Camera
+* AE Concepts: Rotoscoping, Puppets, Lights + Camera
 
 ***
-**Exercise**: In pairs - discuss your ideas for project 3. After talking you will then present your partner's idea to the class.
+**Exercise**: Do this [rotoscoping tutorial](https://helpx.adobe.com/after-effects/how-to/rotoscoping.html). Have fun - add a puppet. For those who want to share - we can look at them at the end of class. 
 ***
 
 ##### Assignment:
