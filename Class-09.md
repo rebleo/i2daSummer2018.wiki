@@ -9,7 +9,7 @@
 * AE Concepts: Rotoscoping, Puppets, Lights + Camera
 
 ***
-**Exercise**: Do this [rotoscoping tutorial](https://helpx.adobe.com/after-effects/how-to/rotoscoping.html). Have fun - add a puppet. For those who want to share - we can look at them at the end of class. 
+**Exercise**: Do this [rotoscoping tutorial](https://helpx.adobe.com/after-effects/how-to/rotoscoping.html). Have fun - add a puppet, shapes, an animated background, etc. For those who want to share - we can look at them at the end of class. 
 ***
 
 ##### Assignment:
