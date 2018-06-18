@@ -4,9 +4,9 @@
 #### 
 ##### In Class
 * Screening - more AE magic
-* In pairs, discuss your final project ideas. Together, try to make a decision on which will be the most successful animation. You will then share your conversation with the class. 
+* In pairs, discuss your final project ideas. Together, try to make a decision on which will be the most successful animation. What will your piece look like? How will you make your assets? You will then present your partner's final idea with the class.
 * Individual AE tutorials + research
-* Start working on the storyboard and assets for your final.
+* Start working on your storyboard and assets for your final.
 
 ***
 ##### Assignment:
