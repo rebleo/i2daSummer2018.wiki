@@ -3,6 +3,7 @@
 
 #### 
 ##### In Class
+* Screening - more AE magic
 * In pairs, discuss your final project ideas. Together, try to make a decision on which will be the most successful animation. You will then share your conversation with the class. 
 * Individual AE tutorials + research
 * Start working on the storyboard and assets for your final.
