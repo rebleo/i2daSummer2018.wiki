@@ -33,7 +33,7 @@ Character Animations:
 * Yasmin
 * Joanna: [Sita](https://joannacruz65.wixsite.com/animation/single-post/2018/06/17/Sita-Sings-the-Blues)
 I like the scene is San Francisco as it is a simple drawing on top of a real picture. The drawing is simple yet the animation and the expression of the characters are very realistic. The second scene I like is at of a heart and other changing images that are very well synchronized with the music especially with the beat. The third scene I like is when Sita is singing during the day and then the moon walks in to turn it into night.
-
+* Harris: [SStB](https://animation938000383.wordpress.com/2018/06/18/sita-sings-the-blues/)
 * Karen: [SStB](https://karenloanimation.wordpress.com/2018/06/14/sstb/)
 * Jimmy: [SStB](https://jpalencia473635359.wordpress.com/blog/)
 * konstantinos [SStB](https://kmoriatis.tumblr.com/)
