@@ -10,6 +10,7 @@
 
 ***
 **Exercise**: Do this [rotoscoping tutorial](https://helpx.adobe.com/after-effects/how-to/rotoscoping.html). Have fun - add a puppet, shapes, an animated background, etc. For those who want to share - we can look at them at the end of class. 
+* [Puppet Pin Notes](http://oldobjectsnewideas.com/ida/summer2018/puppet.pdf)
 ***
 
 ##### Assignment:
