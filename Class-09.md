@@ -29,3 +29,7 @@ rotobrush and other tools
 “puppet” (separate layers for each characters limbs, and animating them)
 3. Just mess around/ explore different effects and apply them to layers in an interesting
 way!
+
+##### Home Work:
+* student 1
+* student 2
