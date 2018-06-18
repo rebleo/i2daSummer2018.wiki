@@ -30,7 +30,7 @@ Character Animations:
 * Read: Rune Madsen’s [Intro to Color Theory](https://programmingdesignsystems.com/color/a-short-history-of-color-theory/index.html) and [Color Models + Color Spaces](https://programmingdesignsystems.com/color/color-models-and-color-spaces/index.html) (ignore the Color in P5.js section at the end)
 * Do: Think of at least three ideas for [project 3](https://github.com/rebleo/i2daSummer2018/wiki/Class-08#project-3---ae). Sketch them out in your sketchbook. 
 
-## Homework:
+##### Homework:
 * Yasmin
 * Joanna: [Sita](https://joannacruz65.wixsite.com/animation/single-post/2018/06/17/Sita-Sings-the-Blues)
 I like the scene is San Francisco as it is a simple drawing on top of a real picture. The drawing is simple yet the animation and the expression of the characters are very realistic. The second scene I like is at of a heart and other changing images that are very well synchronized with the music especially with the beat. The third scene I like is when Sita is singing during the day and then the moon walks in to turn it into night.
