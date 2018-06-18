@@ -37,6 +37,7 @@ I like the scene is San Francisco as it is a simple drawing on top of a real pic
 * Karen: [SStB](https://karenloanimation.wordpress.com/2018/06/14/sstb/)
 * Jimmy: [SStB](https://jpalencia473635359.wordpress.com/blog/)
 * konstantinos [SStB](https://kmoriatis.tumblr.com/)
+* Vanessa - [SStB](https://vanevisual.wordpress.com/2018/06/18/sita-sings-the-blues/)
 ***
 ##### Project 3 - AE:
 Make an animation using the tools + techniques we learned in class in AE. Must be at least 10 seconds with sound and include at least 5 layers all animated. 
