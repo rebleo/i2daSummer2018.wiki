@@ -17,6 +17,7 @@
 * Share: Thinking about the chapters you just read – take a still image from one of your animation projects into photoshop and look at its histogram and pixel values. Then adjust some element of the color, hue, saturation, or lightness values making sure to document your changes as numeric RGB values. Post the original and your new creation. Explain your decisions, both technically and conceptually – citing ideas or inspiration from the reading. Post below.
 * Do: Think of at least three ideas for your final project. Sketch them out in your sketchbook. Be prepared to discuss them in class.
 
+***
 ##### Final Project:
 Make an animation using the tools + techniques we learned in class in AE. Must be at least 10 seconds with sound and include at least 5 layers all animated. 
 
@@ -30,6 +31,7 @@ rotobrush and other tools
 3. Just mess around/ explore different effects and apply them to layers in an interesting
 way!
 
+***
 ##### Home Work:
 * student 1
 * student 2
