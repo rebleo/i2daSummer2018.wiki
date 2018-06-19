@@ -40,3 +40,4 @@ way!
 * Michiko - [Color Theory](https://michikosa.wordpress.com/2018/06/19/class9_color/)
 * Harris - [Color Theory](https://animation938000383.wordpress.com/2018/06/19/color-theory/)
 * Dinesh - [Color Theory](https://wp.me/p9Zmex-I)
+* Nastaja - [Color Theory](https://nastaja342681017.wordpress.com/2018/06/19/nyc/)
