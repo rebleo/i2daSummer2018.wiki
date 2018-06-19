@@ -34,5 +34,5 @@ way!
 
 ***
 ##### Home Work:
-* student 1
+* Joanna [Color Theory](https://www.wix.com/dashboard/4d3fc50d-ab38-4a27-9639-1686650b9231/app/61f33d50-3002-4882-ae86-d319c1a249ab?referralInfo=sidebar)
 * student 2
