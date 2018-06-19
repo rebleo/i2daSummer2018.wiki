@@ -39,3 +39,4 @@ way!
 * Vanessa: [Color Theory](https://vanevisual.wordpress.com/2018/06/19/color-theory/)
 * Michiko - [Color Theory](https://michikosa.wordpress.com/2018/06/19/class9_color/)
 * Harris - [Color Theory](https://animation938000383.wordpress.com/2018/06/19/color-theory/)
+* Dinesh - [Color Theory](https://wp.me/p9Zmex-I)
