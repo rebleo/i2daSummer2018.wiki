@@ -42,3 +42,4 @@ way!
 * Dinesh - [Color Theory](https://wp.me/p9Zmex-I)
 * Nastaja - [Color Theory](https://nastaja342681017.wordpress.com/2018/06/19/nyc/)
 * Bryan -  [Color Theory](https://sleeppyy1.wordpress.com/hue/)
+* Yasmin - [Color theory] (https://wordpress.com/post/yazcona.wordpress.com/34)
