@@ -35,4 +35,4 @@ way!
 ***
 ##### Home Work:
 * Joanna [Color Theory](https://joannacruz65.wixsite.com/animation/single-post/2018/06/18/Color-Theory)
-* student 2
+* Karen: [Color Theory](https://karenloanimation.wordpress.com/2018/06/19/color-theory/)
