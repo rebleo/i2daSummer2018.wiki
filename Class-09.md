@@ -41,3 +41,4 @@ way!
 * Harris - [Color Theory](https://animation938000383.wordpress.com/2018/06/19/color-theory/)
 * Dinesh - [Color Theory](https://wp.me/p9Zmex-I)
 * Nastaja - [Color Theory](https://nastaja342681017.wordpress.com/2018/06/19/nyc/)
+* Bryan -  [Color Theory](https://sleeppyy1.wordpress.com/hue/)
