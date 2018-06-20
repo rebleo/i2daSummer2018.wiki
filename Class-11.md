@@ -10,7 +10,7 @@
 ***
 ##### Story boards:
 * [my name](http://www.thisgreatlink.bix)
-* [Vanessa](https://vanevisual.wordpress.com/2018/06/20/storyboard/)
-* [Joanna](https://joannacruz65.wixsite.com/animation/single-post/2018/06/20/Storyboard)
+* Vanessa - [Storyboard](https://vanevisual.wordpress.com/2018/06/20/storyboard/)
+* Joanna - [Storyboard](https://joannacruz65.wixsite.com/animation/single-post/2018/06/20/Storyboard)
 * Priya - [Storyboard](https://qcpriyasingh.wixsite.com/portfolio/classwork?lightbox=dataItem-jind0jpl)
 * Michiko - [Storyboard](https://vimeo.com/276055248)
