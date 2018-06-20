@@ -43,3 +43,4 @@ way!
 * Nastaja - [Color Theory](https://nastaja342681017.wordpress.com/2018/06/19/nyc/)
 * Bryan -  [Color Theory](https://sleeppyy1.wordpress.com/hue/)
 * Yasmin - [Color theory](https://wordpress.com/post/yazcona.wordpress.com/34)
+* Yanisel- [Color Theory](https://yaniselramirez.wordpress.com/2018/06/20/image-color-change/)
