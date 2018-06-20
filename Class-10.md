@@ -12,4 +12,5 @@
 ##### Assignment:
 * Do: Create a storyboard for your final. This can be done by hand or on the computer - but each frame must be at least 5 x 7" and include color!
 
+***
 Priya - [Storyboard](https://qcpriyasingh.wixsite.com/portfolio/classwork?lightbox=dataItem-jind0jpl)
