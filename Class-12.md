@@ -4,5 +4,7 @@
 
 ##### Assignment:
 * Share: Screenshot or some process footage of your final.
-* Do: 
+* Do: Work on your final project
 ***
+
+##### Final Project Process:
