@@ -6,7 +6,7 @@
 
 ***
 ##### Assignment:
-*[Share](https://github.com/rebleo/i2daSummer2018/wiki/Class-12): An image or video link that is inspiring or somehow relevant to you for your final project.  
+* [Share](https://github.com/rebleo/i2daSummer2018/wiki/Class-12): An image or video link that is inspiring or somehow relevant to you for your final project + any process you made today. 
 ***
 ##### Story boards:
 * [my name](http://www.thisgreatlink.bix)
