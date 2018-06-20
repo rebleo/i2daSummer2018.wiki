@@ -6,3 +6,5 @@ Work on Final Projects
 * Share: Screenshot or some process footage of your final. 
 * Do: Work on Final Projects
 ***
+
+##### Final Project Process:
