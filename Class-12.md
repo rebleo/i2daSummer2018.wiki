@@ -8,3 +8,4 @@
 ***
 
 ##### Final Project Process:
+* Vanessa [Final Progress](https://vimeo.com/276304113) [original inspiration](https://www.youtube.com/watch?v=QUVNye_URI8)starts at sec 42.
