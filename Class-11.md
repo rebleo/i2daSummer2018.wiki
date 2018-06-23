@@ -15,4 +15,5 @@
 * Priya - [Storyboard](https://qcpriyasingh.wixsite.com/portfolio/classwork?lightbox=dataItem-jind0jpl)
 * Michiko - [Storyboard](https://vimeo.com/276055248)
 * Jimmy - [Storyboard](https://jpalencia473635359.files.wordpress.com/2018/06/untitled1.gif)
+* Bryan - [Storyboard ](https://sleeppyy1.wordpress.com/storyboard/)
 * Yanisel- [Storyboard](https://yaniselramirez.wordpress.com/2018/06/20/story-board/)
