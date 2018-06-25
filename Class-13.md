@@ -9,3 +9,4 @@ Work on Final Projects
 
 ##### Final Project Process:
 * Yanisel- [Screenshots/process](https://yaniselramirez.wordpress.com/media/)
+* Michiko - [Screenshots/process](https://michikosa.wordpress.com/2018/06/21/after-effect/)
