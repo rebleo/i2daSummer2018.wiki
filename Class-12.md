@@ -9,3 +9,4 @@
 
 ##### Final Project Process:
 * Vanessa [Final Progress](https://vimeo.com/276304113) and [original inspiration](https://www.youtube.com/watch?v=QUVNye_URI8) starts at sec 42.
+* Priya - [Final Progress](https://vimeo.com/276863985)
