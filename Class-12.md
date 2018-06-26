@@ -12,3 +12,4 @@
 * Priya - [Final Progress](https://vimeo.com/276863985)
 * Yanisel- [Final progress](https://vimeo.com/276927320)
 * Joanna- [Final progress](https://joannacruz65.wixsite.com/animation/single-post/2018/06/26/Animation-Project)
+* Dinesh- [Final progress](https://wp.me/s9Zmex-progress)
