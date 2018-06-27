@@ -8,4 +8,4 @@
 * Nastaja [FINAL](https://nastaja342681017.wordpress.com/2018/06/27/d-a-final/)
 * Vanessa [Final Project](https://vimeo.com/277196302)
 * Michiko [FINAL](https://vimeo.com/276954164)
-* Joanna [My Life] (https://youtu.be/gvxXuNTQ4DA)
+* Joanna [My Life](https://youtu.be/gvxXuNTQ4DA)
