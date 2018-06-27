@@ -8,5 +8,5 @@
 * Nastaja [FINAL](https://nastaja342681017.wordpress.com/2018/06/27/d-a-final/)
 * Vanessa [Final Project](https://vimeo.com/277196302)
 * Michiko [FINAL](https://vimeo.com/276954164)
-* Joanna [My Life](https://youtu.be/EOD2p68pPDU)
+* Joanna [My Life](https://youtu.be/oN3OCv_TyAk)
 * Priya [Wizard of Oz](https://vimeo.com/277310323)
