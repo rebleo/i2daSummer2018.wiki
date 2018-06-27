@@ -9,3 +9,4 @@
 * Vanessa [Final Project](https://vimeo.com/277196302)
 * Michiko [FINAL](https://vimeo.com/276954164)
 * Joanna [My Life](https://youtu.be/EOD2p68pPDU)
+* Priya [Wizard of Oz](https://vimeo.com/277310323)
